@@ -1,0 +1,28 @@
+STUDENT PERFORMANCE DATA MINING PROJECT
+==================================================
+
+ASSOCIATION RULE MINING
+Frequent Itemsets: 25074
+Association Rules: 44248
+Pass Rules: 3296
+Fail Rules: 0
+
+ANOMALY DETECTION
+Normal Students: 616
+Anomalous Students: 33
+Anomaly Percentage: 5.08%
+
+LIMITATIONS
+- Association rules identify relationships, not causal effects.
+- Association rule results depend on support and confidence thresholds.
+- Isolation Forest contamination was set to 0.05.
+- Detected anomalies are not necessarily errors.
+- Classification performance depends on the selected features and data split.
+- Further validation is needed before applying the findings in real educational settings.
+
+FUTURE WORK
+- Test different association rule thresholds.
+- Compare additional anomaly detection algorithms.
+- Improve model performance using feature selection.
+- Validate models on independent student datasets.
+- Explore additional factors affecting student performance.
