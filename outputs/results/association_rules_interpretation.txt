@@ -1,0 +1,20 @@
+Association Rule Mining Results
+========================================
+
+Total Association Rules: 44248
+Performance Rules: 3296
+Pass Rules: 3296
+Fail Rules: 0
+
+Top 5 Pass Rules:
+               antecedents                                consequents  support  confidence     lift
+ frozenset({Mjob_teacher})      frozenset({Medu_4, Performance_Pass}) 0.100154    0.902778 3.639148
+ frozenset({Mjob_teacher})      frozenset({Performance_Pass, Fedu_4}) 0.055470    0.500000 2.846491
+       frozenset({Fedu_4})      frozenset({Medu_4, Performance_Pass}) 0.134052    0.679687 2.739858
+    frozenset({Pstatus_A}) frozenset({Performance_Pass, famsize_LE3}) 0.061633    0.500000 1.931548
+frozenset({schoolsup_yes})      frozenset({Performance_Pass, Walc_1}) 0.058552    0.558824 1.656057
+
+Top 5 Fail Rules:
+Empty DataFrame
+Columns: [antecedents, consequents, support, confidence, lift]
+Index: []
