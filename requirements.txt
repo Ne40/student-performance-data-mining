@@ -1,7 +1,9 @@
-pandas
+pandas>=1.5
 numpy
 matplotlib
 seaborn
 scikit-learn
 mlxtend
 jupyterlab
+dash>=2.18,<5
+plotly>=5.15

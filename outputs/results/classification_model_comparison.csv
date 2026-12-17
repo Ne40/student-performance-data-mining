@@ -1,0 +1,5 @@
+Model,Accuracy,Fail Recall
+Decision Tree (before),0.8692,0.75
+Random Forest (before),0.8462,0.7
+Decision Tree (tuned),0.9462,0.7
+Random Forest (tuned),0.8923,0.7
